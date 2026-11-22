@@ -10,7 +10,7 @@ Light soy sauce,asian sauces,1,bottle,open,fridge,no,low,,,"Superior light soy"
 Oyster sauce,asian sauces,1,bottle,open,fridge,no,low,,,"Thick, savory"
 Fish sauce,asian sauces,1,bottle,open,fridge,no,low,,,"Salty, umami"
 Worcestershire sauce,seasonings,1,bottle,open,fridge,no,low,,,"Seasoning sauce"
-Mayonnaise,seasonings,0.5,jar,open,fridge,yes,medium,,keep in stock,"Avocado mayo"
+Mayonnaise,seasonings,0.5,cup,open,fridge,yes,medium,,keep in stock,"Avocado mayo"
 Mirin,asian sauces,1,bottle,open,fridge,no,low,,,
 Yellow curry paste,asian sauces,1,container,,fridge,yes,low,,,Mae Ploy
 Shaoxing wine,wine,1,bottle,open,fridge,no,low,,,
@@ -92,11 +92,11 @@ Beef tallow (sealed),oils & fats,400,grams,sealed,garage,no,low,,,"Sealed jar; g
 All-purpose flour,baking,5,pounds,sealed,pantry,no,low,Whole Foods,keep in stock,King Arthur unbleached
 Dried bread cubes,baking,,,,pantry,no,low,,,
 Dutch process cocoa powder,baking,1,container,open,pantry,no,low,,,"purchased 2021"
-Eggs,dairy,18,each,,fridge,yes,medium,Whole Foods,keep in stock,Vital Farms
+Eggs,dairy,10,each,,fridge,yes,medium,Whole Foods,keep in stock,Vital Farms
 Anchovy fillets,seafood,1,jar,open,,no,low,,keep in stock,
 Coriander seeds,spices,1,jar,,pantry,no,low,,keep in stock,
 Red onion,produce,0,each,,pantry,yes,medium,,keep in stock,
-Butter,dairy,2,sticks,open,fridge,yes,low,,keep in stock,
+Butter,dairy,0,sticks,open,fridge,yes,low,,keep in stock,
 Butter (frozen),dairy,2,packs,sealed,freezer,yes,low,,,Sticks
 
 Buckwheat grits,dried ingredients,0.5,cups,,pantry,no,low,,,
@@ -119,39 +119,25 @@ Melinda hot sauce,seasonings,1,bottle,sealed,fridge,no,low,,,
 Organic short white rice,dried ingredients,1,bag,sealed,pantry,no,low,,,
 Dijon mustard,fermented pastes,1,jar,sealed,pantry,no,low,,,"Grey Poupon"
 Harissa,fermented pastes,6,oz,sealed,pantry,no,low,,,"Tunisian harissa"
-Fig spread,preserved foods,0.9,jar,open,fridge,yes,medium,,,"Almost full"
+Fig spread,preserved foods,0.5,jar,open,fridge,yes,medium,,,Half jar remains
 Pistachios,nuts,30,oz,,pantry,no,low,,,"Roasted, salted"
-Cilantro,produce,0.5,bunch,,fridge,yes,medium,,,
-Dill,produce,1,bunch,,fridge,yes,medium,Whole Foods,,Organic
 Red potatoes,produce,9,lb,,pantry,yes,low,Costco,,
-Dubliner cheese,cheese,1,block,sealed,fridge,yes,low,Costco,,
-Sauerkraut,preserved vegetables,0.5,container,,fridge,yes,low,,,
+Dubliner cheese,cheese,1,block,open,fridge,yes,low,Costco,,Most of block remains
 Onion,produce,1,each,,pantry,yes,low,,,Yellow
 Granulated sugar,sweeteners,,bag,,pantry,no,low,Whole Foods,,365 organic
-Pickled red onions,preserved vegetables,1.5,cups,,fridge,yes,medium,,,"Homemade 2026-09-20"
+Pickled red onions,preserved vegetables,0.5,cups,,fridge,yes,medium,,,"Homemade 2026-09-20"
 Scuccuzzù pasta,pasta,500,grams,sealed,pantry,no,low,Italian Harvest,,"Organic Ligurian pasta; Alta Valle Scrivia; 15-minute cooking time"
 
 Roasted white sesame seeds,nuts & seeds,8,oz,open,pantry,no,low,,,"Best by May 22 2023; tasted fine Sep 27 2026"
 Organic coconut chips,dried ingredients,0.3,lb,open,pantry,no,low,Berkeley Bowl West,,
-Rye bread,bakery,0.5,loaf,frozen,freezer,yes,low,Beckmann's,,
 Coconut water,beverages,1,container,sealed,pantry,no,low,Harmless Harvest,,
 Prepared horseradish,condiments,1,jar,sealed,fridge,yes,medium,Bubbies,,
 Whole milk,dairy,,container,,fridge,yes,medium,Whole Foods,keep in stock,Clover Sonoma organic
 Fish sauce (premium),asian sauces,1,bottle,sealed,pantry,no,low,Berkeley Bowl,,Son
 Chicken thighs (boneless skinless),poultry,0.6667,pack,frozen,freezer,yes,low,Costco,,Organic
-Turkey breast (oven-browned),poultry,1,breast,sealed,fridge,yes,medium,Costco,,Fully cooked
-Whole milk yogurt,dairy,2,containers,sealed,fridge,yes,medium,Costco,,Bellwether Farms organic a2; 32 oz each
-Feta,cheese,14,oz,sealed,fridge,yes,low,Costco,,Valbreso French sheep's milk
-Shiitake mushrooms,produce,1,cup,,fridge,yes,medium,Costco,,Organic
-Summer squash,produce,2,each,,fridge,yes,medium,Costco,,Organic
-Grape tomatoes,produce,0.8,lb,,fridge,yes,medium,Costco,,
-Arugula,produce,10,oz,,fridge,yes,high,Costco,,Organic
-Asian pears,produce,2,each,,fridge,yes,medium,Costco,,
-Guava,produce,1,each,,fridge,yes,medium,Berkeley Bowl,,
+Whole milk yogurt,dairy,1,containers,open,fridge,yes,medium,Costco,,Bellwether Farms organic a2; 32 oz each
 Argentine red shrimp,seafood,2,lb,frozen,freezer,yes,low,Costco,,"Kirkland; raw, peeled, tail-off"
-Frozen cut spinach,produce,3,lb,frozen,freezer,yes,low,Berkeley Bowl,,Woodstock organic
-Fillo sheets,baking,1,box,frozen,freezer,yes,low,Berkeley Bowl,,Organic
-Shallots,produce,1.19,lb,,pantry,yes,low,Whole Foods,,Organic
+Frozen cut spinach,produce,2.5,lb,frozen,freezer,yes,low,Berkeley Bowl,,Woodstock organic
 Sardines,canned goods,6,cans,sealed,pantry,no,low,Costco,,Wild Planet in olive oil; 4.4 oz each
 Dried glass noodles,pasta,0.5,package,open,pantry,no,low,,,
 Roasted seaweed snacks,dried ingredients,10,packs,sealed,pantry,no,low,Berkeley Bowl,,Organic
@@ -180,15 +166,13 @@ Rice vinegar,vinegars,,bottle,,pantry,no,low,Whole Foods,,Marukan seasoned rice 
 Raw peanuts,nuts,20,oz,,pantry,no,low,,,
 Virgin coconut oil,oils & fats,10,oz,open,pantry,no,low,,,
 Moroccan-spiced kabocha squash soup,prepared foods,2,quarts,frozen,freezer,yes,low,,,Homemade
+Turkey pozole verde,prepared foods,2,quarts,frozen,freezer,yes,low,,,Homemade
+Raw pepitas,nuts & seeds,0.5,cup,open,pantry,no,low,,,
 Cannellini beans,canned goods,2,cans,,pantry,no,low,Whole Foods,,365 organic
 Pumpkin puree,canned goods,1,can,,pantry,no,low,Whole Foods,,365
-Guacamole,prepared foods,0.63,lb,,fridge,yes,high,Whole Foods,,Mild; no tomato
-Mint,produce,1,bunch,,fridge,yes,medium,Whole Foods,,Organic
-Green onions,produce,1,bunch,,fridge,yes,medium,Whole Foods,,Organic
-Lemon curd yogurt,dairy,4,containers,,fridge,yes,medium,Whole Foods,,Ellenos
 English breakfast tea,beverages,1,box,,pantry,no,low,Whole Foods,,Taylors of Harrogate
 Coffee,beverages,1,bag,,pantry,no,low,Whole Foods,,Blue Bottle Bright Blend organic
-Green cabbage,produce,3,lb,,fridge,yes,medium,Whole Foods,,Organic
+Green cabbage,produce,1,lb,,fridge,yes,medium,Whole Foods,,Organic
 Celery,produce,1,bunch,,fridge,yes,medium,,,
 Whole allspice berries,whole spices,0.5,oz,sealed,pantry,no,low,,,Paradise brand
 Dried oregano,spices,0.5,oz,sealed,pantry,no,low,,,Paradise brand; whole oregano
