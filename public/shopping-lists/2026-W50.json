@@ -6,86 +6,86 @@
   "completed_date": null,
   "items": [
     {
-      "name": "Yellow onions — 2 large",
+      "name": "Yellow onions (2 large)",
       "for": [
         "Onion Masala"
       ]
     },
     {
-      "name": "Garlic — 1 bulb",
+      "name": "Garlic (1 bulb)",
       "for": [
         "Onion Masala"
       ]
     },
     {
-      "name": "Fresh ginger — 1 piece",
+      "name": "Fresh ginger (1 piece)",
       "for": [
         "Onion Masala"
       ]
     },
     {
-      "name": "Tomatoes — 2 medium",
+      "name": "Tomatoes (2 medium)",
       "for": [
         "Onion Masala"
       ]
     },
     {
-      "name": "Lemons — 2",
+      "name": "Lemons (2)",
       "for": [
         "Chana Masala",
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Cilantro — 1 bunch",
+      "name": "Cilantro (1 bunch)",
       "for": [
         "Chana Masala"
       ]
     },
     {
-      "name": "Ghee — 1 jar",
+      "name": "Ghee (1 jar)",
       "for": [
         "Chana Masala"
       ]
     },
     {
-      "name": "Butter lettuce — 2 heads",
+      "name": "Butter lettuce (2 heads)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Broccolini — 2 bunches",
+      "name": "Broccolini (2 bunches)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Green peas — 400 g",
+      "name": "Green peas (400 g)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Fingerling potatoes — 1 lb",
+      "name": "Fingerling potatoes (1 lb)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Shallots — 4",
+      "name": "Shallots (4)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Black olives with pits — 20",
+      "name": "Black olives with pits (20)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
     },
     {
-      "name": "Wholegrain mustard — 1 jar",
+      "name": "Wholegrain mustard (1 jar)",
       "for": [
         "Niçoise-style Tuna Salad"
       ]
@@ -96,10 +96,12 @@
     },
     {
       "name": "Cinnamon sticks",
-      "for": []
+      "for": [
+        "Homemade Garam Masala"
+      ]
     },
     {
-      "name": "Cardamom pods — enough for ½ tsp seeds",
+      "name": "Cardamom pods (enough for ½ tsp seeds)",
       "for": [
         "Homemade Garam Masala"
       ]
