@@ -30,9 +30,10 @@
       ]
     },
     {
-      "name": "Lemon — 1",
+      "name": "Lemons — 2",
       "for": [
-        "Chana Masala"
+        "Chana Masala",
+        "Niçoise-style Tuna Salad"
       ]
     },
     {
@@ -45,6 +46,48 @@
       "name": "Ghee — 1 jar",
       "for": [
         "Chana Masala"
+      ]
+    },
+    {
+      "name": "Butter lettuce — 2 heads",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Broccolini — 2 bunches",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Green peas — 400 g",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Fingerling potatoes — 1 lb",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Shallots — 4",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Black olives with pits — 20",
+      "for": [
+        "Niçoise-style Tuna Salad"
+      ]
+    },
+    {
+      "name": "Wholegrain mustard — 1 jar",
+      "for": [
+        "Niçoise-style Tuna Salad"
       ]
     }
   ]
