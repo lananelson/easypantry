@@ -1,0 +1,51 @@
+{
+  "title": "Week 50 (Dec 7-13, 2026)",
+  "week": "2026-W50",
+  "created": "2026-12-04",
+  "status": "active",
+  "completed_date": null,
+  "items": [
+    {
+      "name": "Yellow onions — 2 large",
+      "for": [
+        "Onion Masala"
+      ]
+    },
+    {
+      "name": "Garlic — 1 bulb",
+      "for": [
+        "Onion Masala"
+      ]
+    },
+    {
+      "name": "Fresh ginger — 1 piece",
+      "for": [
+        "Onion Masala"
+      ]
+    },
+    {
+      "name": "Tomatoes — 2 medium",
+      "for": [
+        "Onion Masala"
+      ]
+    },
+    {
+      "name": "Lemon — 1",
+      "for": [
+        "Chana Masala"
+      ]
+    },
+    {
+      "name": "Cilantro — 1 bunch",
+      "for": [
+        "Chana Masala"
+      ]
+    },
+    {
+      "name": "Ghee — 1 jar",
+      "for": [
+        "Chana Masala"
+      ]
+    }
+  ]
+}
