@@ -36,6 +36,9 @@ jobs:
           cd app
           npm ci
 
+      - name: Regenerate recipe index
+        run: scripts/generate-recipe-index.sh
+
       - name: Build Vite app
         run: |
           cd app
