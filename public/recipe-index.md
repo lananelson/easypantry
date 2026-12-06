@@ -2445,6 +2445,27 @@ Auto-generated from recipe files. Do not edit manually.
 - 2 cups water
 - salt and pepper
 
+## peanut-sesame-noodles
+**Peanut Sesame Noodles**
+
+- 1/2 cup smooth peanut butter
+- 1/4 cup soy sauce
+- 1 tbsp fresh ginger, minced or grated
+- 1 garlic clove, minced or grated
+- 2 tbsp unseasoned rice vinegar
+- 1 1/2 tbsp toasted sesame oil
+- 1 tbsp honey or agave nectar
+- 1 tsp red pepper flakes, or hot sauce or chili paste to taste
+- 1/3 cup warm water
+- 3/4 lb dried buckwheat soba or other noodles
+- 4 scallions, thinly sliced
+- 1 red bell pepper, julienned
+- 1 yellow bell pepper, julienned
+- 1 medium carrot, julienned
+- 1/2 large or 2 small seedless cucumbers, julienned
+- 1 cup firm or extra-firm tofu, cut into thick matchsticks
+- 3 tbsp toasted sesame seeds (black, white or both)
+
 ## penne-roasted-broccoli-pistachio-gremolata
 **Penne with Roasted Broccoli and Pistachio Gremolata**
 
@@ -2531,6 +2552,23 @@ Auto-generated from recipe files. Do not edit manually.
 - 1 pound shrimp, shelled, cut into 1/2-inch pieces
 - 3/4 cup Cheddar, shredded
 - 3/4 cup Jack cheese, shredded
+
+## potato-pizza
+**Potato Pizza, Even Better**
+
+- 1 batch pizza dough (ingredients below)
+- 4 cups lukewarm water
+- 4 tsp fine sea salt or table salt
+- 6–8 small or medium Yukon Gold potatoes (1 kg), peeled
+- 1 medium yellow onion, diced
+- 1/2 tsp ground black pepper
+- 4–5 tbsp olive oil
+- 1 tbsp fresh rosemary
+- 250 g all-purpose or bread flour
+- 1 1/4 tsp (5 g) instant or active dry yeast
+- Heaped 1/4 tsp fine sea salt or table salt
+- Heaped 1/4 tsp sugar
+- 150 g room-temperature water
 
 ## potatoes-boulangere
 **Potatoes à la Boulangère**
@@ -3140,6 +3178,19 @@ Auto-generated from recipe files. Do not edit manually.
 - 10 g baking soda
 - Cornmeal or semolina, for the trays
 
+## spaghetti-pie-pecorino-black-pepper
+**Spaghetti Pie with Pecorino and Black Pepper**
+
+- Butter to grease the pan
+- 1/2 lb broccoli rabe, trimmed and chopped (optional)
+- 1 lb dried spaghetti
+- 1 1/2 cups milk
+- 3 large eggs, beaten
+- 2-3 tsp ground black pepper
+- 2 tsp coarse or kosher salt
+- 8 oz aged pecorino, finely grated
+- 8 oz fontina, grated
+
 ## spicy-butter-garlic-pasta
 **Spicy Butter Garlic Pasta**
 
@@ -3387,6 +3438,25 @@ Auto-generated from recipe files. Do not edit manually.
 - 1/2 cup grated sharp cheddar cheese
 - 1/4 cup grated Parmesan cheese
 - 1 tablespoon butter
+
+## tangy-braised-chickpeas
+**Tangy Braised Chickpeas with Carrots and Mushrooms**
+
+- Olive oil, 4 tbsp
+- 1 medium onion, thinly sliced
+- 4 garlic cloves, thinly sliced
+- 2 large carrots (12 oz), cut into 1/4-inch rounds
+- Kosher salt
+- Ground black pepper
+- Red pepper flakes, 1/4 tsp
+- 6 oz portobello mushrooms, cut into thick 1/2-inch slices
+- Tomato paste, 4 tbsp
+- Dark brown sugar, 1 1/2 tbsp
+- Mushroom or vegetable stock, 3-4 cups
+- Red wine or sherry vinegar, 1/3 cup
+- Soy sauce or Worcestershire sauce, 2 tsp
+- Chickpeas, two 15-oz cans, rinsed and drained
+- 1 bay leaf
 
 ## thai-peanut-sauce
 **Thai Peanut (Satay) Sauce**
