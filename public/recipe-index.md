@@ -1381,6 +1381,26 @@ Auto-generated from recipe files. Do not edit manually.
 - 20 g basil
 - Salt and black pepper
 
+## harira
+**Harira (Moroccan Chickpea and Lentil Soup)**
+
+- 1 (14 oz) can diced tomatoes
+- 1/2 large white onion, diced
+- 2 tbsp ghee or olive oil
+- 1 (14 oz) can chickpeas, including aquafaba
+- 2 tbsp chopped cilantro
+- 2 tbsp chopped parsley
+- 2 cups water
+- 1/2 tbsp sea salt
+- 1 tsp pepper
+- 1/2 tsp cinnamon
+- 1 tsp ground ginger
+- 1/4 tsp turmeric
+- 1/2 tsp saffron
+- 1 cup dry red lentils
+- 2 tbsp tomato paste mixed with 2 1/2 cups water
+- 1/2 cup flour mixed with 1 cup water
+
 ## harissa-sardine-avocado-toast
 **Harissa Sardine Avocado Toast**
 
