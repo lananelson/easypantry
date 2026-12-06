@@ -2915,6 +2915,20 @@ Auto-generated from recipe files. Do not edit manually.
 - Freshly ground black pepper
 - Flaky sea salt
 
+## sambal-kacang
+**Sambal Kacang (Indonesian Peanut Sauce)**
+
+- 200 g peanuts
+- 4 red chilies
+- 4 shallots
+- 2 garlic cloves
+- 3 lime leaves
+- 700 ml water
+- 2–3 tbsp kecap manis
+- 2 tsp salt
+- 1 tsp mushroom bouillon
+- 30 g palm sugar
+
 ## savory-vegan-lasagna
 **Savory Vegan Lasagna**
 
