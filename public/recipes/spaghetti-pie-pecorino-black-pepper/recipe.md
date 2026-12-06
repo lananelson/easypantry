@@ -37,3 +37,4 @@ ayurvedic: [cheese and eggs are heavy, black pepper is heating]
 
 - Source: https://smittenkitchen.com/2016/01/spaghetti-pie-with-pecorino-and-black-pepper/
 - Author: Deb Perelman, adapted from Justin Chapple at Food & Wine
+- Original recipe: Cacio e Pepe Pasta Pie, Justin Chapple, Food & Wine (May 2015): https://www.foodandwine.com/recipes/cacio-e-pepe-pasta-pie
