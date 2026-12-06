@@ -70,6 +70,6 @@ ayurvedic: []
 
 ## Recipe index
 
-Do not edit `public/recipe-index.md` manually when adding or changing a recipe. The `Regenerate recipe index` GitHub Action runs on pull requests that change `public/recipes/**`, executes `scripts/generate-recipe-index.sh`, and commits the generated index back to the PR branch when needed.
+Do not edit `public/recipe-index.md` manually when adding or changing a recipe. The `Regenerate recipe index` GitHub Action runs on direct pushes to `main` and same-repository pull requests that change `public/recipes/**`, and can also be run manually. It executes `scripts/generate-recipe-index.sh` and commits the generated index back to the relevant branch when needed. The Pages build also regenerates the index before building, independently of the index workflow.
 
 The local pre-commit hook may still regenerate the index during local development; that is compatible with the GitHub Action, which will make no commit when the index is already current.
