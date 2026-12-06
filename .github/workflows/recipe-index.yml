@@ -1,22 +1,33 @@
 name: Regenerate recipe index
 
 on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "public/recipes/**"
+      - "scripts/generate-recipe-index.sh"
+      - ".github/workflows/recipe-index.yml"
   pull_request:
     paths:
       - "public/recipes/**"
+
+concurrency:
+  group: recipe-index-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
   regenerate:
-    if: github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     steps:
       - name: Checkout PR branch
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.head_ref }}
+          ref: ${{ github.head_ref || github.ref_name }}
 
       - name: Regenerate recipe index
         run: scripts/generate-recipe-index.sh
