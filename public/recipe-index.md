@@ -2103,6 +2103,25 @@ Auto-generated from recipe files. Do not edit manually.
 - Leaves and tender stems from 1 small bunch cilantro
 - ½ cup crushed roasted peanuts, salted or unsalted
 
+## mushroom-bourguignon
+**Mushroom Bourguignon**
+
+- 2 tbsp olive oil
+- 2 tbsp softened butter
+- 2 lb portobello or cremini mushrooms, sliced 1/4 inch thick, stems reserved for another use
+- 1/2 carrot, finely diced
+- 1 small yellow onion, finely diced
+- 2 garlic cloves, minced
+- 1 cup full-bodied red wine
+- 2 cups vegetable or beef broth (use vegetable broth for vegetarian)
+- 2 tbsp tomato paste
+- 1 tsp fresh thyme or 1/2 tsp dried
+- 1 1/2 tbsp all-purpose flour
+- 1 cup peeled pearl onions, thawed if frozen
+- Egg noodles
+- Sour cream and chopped chives or parsley (optional)
+- Salt and black pepper
+
 ## mushroom-laab
 **Mushroom Laab (Laab Het)**
 
