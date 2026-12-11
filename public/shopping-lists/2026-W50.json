@@ -2,8 +2,8 @@
   "title": "Week 50 (Dec 7-13, 2026)",
   "week": "2026-W50",
   "created": "2026-12-04",
-  "status": "active",
-  "completed_date": null,
+  "status": "completed",
+  "completed_date": "2026-12-04",
   "items": [
     {
       "name": "Yellow onions (2 large)",
