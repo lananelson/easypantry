@@ -1510,6 +1510,26 @@ Auto-generated from recipe files. Do not edit manually.
 - 1 tbsp kasoori methi (dried fenugreek leaves), optional
 - 1 cup brown rice, rinsed and drained (optional)
 
+## instant-pot-frijoles-charros
+**Instant Pot Frijoles Charros**
+
+- 3 tablespoons avocado oil
+- 1 white onion, finely chopped
+- 2 medium heirloom tomatoes, diced
+- 5 garlic cloves, minced or pressed in a garlic press
+- 1 jalapeño chile, finely chopped
+- 1 serrano chile, finely chopped
+- 1/2 pound shiitake mushrooms, sliced
+- 4 vegan sausages, casings removed, sliced crosswise 1/2 inch thick
+- 1 pound dried pinto beans, soaked in water overnight and drained
+- 2 teaspoons ground cumin
+- 2 teaspoons salt-free all-purpose seasoning
+- 1 1/2 tablespoons white wine vinegar
+- 5 cups low-sodium vegetable broth
+- 1 teaspoon fine sea salt
+- 1/2 cup chopped cilantro leaves and tender stems
+- 2 green onions, thinly sliced
+
 ## italian-egg-drop-soup
 **Italian Egg-Drop Soup**
 
