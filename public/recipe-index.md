@@ -2239,6 +2239,22 @@ Auto-generated from recipe files. Do not edit manually.
 - Zest and juice of 1 lemon
 - Black pepper to taste
 
+## one-pan-ditalini-and-peas
+**One-Pan Ditalini and Peas**
+
+- 4 tbsp (60 ml) olive oil, or 2 tbsp each olive oil and butter
+- 2 oz (55 g) thinly sliced salami, in strips (optional)
+- 4 minced garlic cloves
+- Red pepper flakes, to taste
+- 1 lb (455 g) dry ditalini
+- 4 cups (945 ml) vegetable broth
+- 2 cups (475 ml) water
+- 2 cups frozen peas (285 g), unthawed
+- 1/2 cup (120 ml) heavy cream
+- Grated zest of 1/2 lemon
+- 1/2 cup grated Parmesan
+- Chopped parsley, mint or basil
+
 ## one-pot-chicken-schmaltzy-rice-lemony-yog
 **One-Pot Chicken & Schmaltzy Rice with Lemony Yog**
 
