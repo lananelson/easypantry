@@ -51,7 +51,7 @@ Cumin seeds,whole spices,1,jar,open,pantry,no,low,,keep in stock,
 Black mustard seeds,spices,1,jar,open,pantry,no,low,,,Whole seeds
 Green cardamom,spices,0,jar,open,pantry,no,low,,,Pods
 Star anise,spices,1,jar,open,pantry,no,low,,,Whole stars
-Cinnamon sticks,spices,0,jar,open,pantry,no,low,,keep in stock,Whole sticks
+Cinnamon sticks,spices,1,package,,pantry,no,low,,keep in stock,Whole sticks
 Omani black limes,spices,1,bag,open,pantry,no,low,,,Dried limes
 Berbere,spices,1,jar,open,pantry,no,low,,,Ethiopian blend
 Nutmeg,spices,1,jar,open,pantry,no,low,,,Whole or ground
@@ -96,7 +96,7 @@ Eggs,dairy,10,each,,fridge,yes,medium,Whole Foods,keep in stock,Vital Farms
 Anchovy fillets,seafood,1,jar,open,,no,low,,keep in stock,
 Coriander seeds,spices,1,jar,,pantry,no,low,,keep in stock,
 Red onion,produce,0,each,,pantry,yes,medium,,keep in stock,
-Butter,dairy,0,sticks,open,fridge,yes,low,,keep in stock,
+Butter,dairy,2,sticks,,fridge,yes,low,,keep in stock,
 Butter (frozen),dairy,2,packs,sealed,freezer,yes,low,,,Sticks
 
 Buckwheat grits,dried ingredients,0.5,cups,,pantry,no,low,,,
