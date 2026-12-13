@@ -10,7 +10,7 @@ Light soy sauce,asian sauces,1,bottle,open,fridge,no,low,,,Superior light soy
 Oyster sauce,asian sauces,1,bottle,open,fridge,no,low,,,"Thick, savory"
 Fish sauce,asian sauces,1,bottle,open,fridge,no,low,,,"Salty, umami"
 Worcestershire sauce,seasonings,1,bottle,open,fridge,no,low,,,Seasoning sauce
-Mayonnaise,seasonings,0.5,cup,open,fridge,yes,medium,,keep in stock,Avocado mayo
+Mayonnaise,seasonings,0,cup,,fridge,yes,medium,,keep in stock,Avocado mayo
 Mirin,asian sauces,1,bottle,open,fridge,no,low,,,
 Yellow curry paste,asian sauces,1,container,,fridge,yes,low,,,Mae Ploy
 Shaoxing wine,wine,1,bottle,open,fridge,no,low,,,
@@ -195,3 +195,4 @@ Fresh dill,produce,1,bunch,,fridge,yes,medium,Market Hall Produce,,
 Half-and-half,dairy,1,pint,,fridge,yes,medium,Trader Joe's,,Organic
 Black pepper Toscano cheese,cheese,1,piece,,fridge,yes,medium,Trader Joe's,,
 Toasted sesame oil,oils & fats,1,bottle,,pantry,no,low,Trader Joe's,,
+Onion masala,prepared foods,1,cup,,,,low,,,Homemade
