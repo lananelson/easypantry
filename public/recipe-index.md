@@ -3096,6 +3096,23 @@ Auto-generated from recipe files. Do not edit manually.
 - Soy sauce, rice vinegar, and Chinese chili oil, for dipping
 - Chicken stock and sliced scallions, to serve in broth (optional)
 
+## sheet-pan-roast-chicken-mustard-glazed-cabbage
+**Sheet-Pan Roast Chicken and Mustard-Glazed Cabbage**
+
+- ½ cup olive oil, plus more for brushing and drizzling
+- 2 tablespoons stone-ground coarse mustard, plus more for serving
+- 4 garlic cloves, minced
+- 4 teaspoons apple cider vinegar
+- 4 teaspoons cumin seeds
+- Kosher salt and black pepper
+- 1 medium head green cabbage (about 2½ pounds)
+- 2 medium red onions, peeled, then cut into ½-inch rounds
+- ¼ cup drained capers
+- 1½ teaspoons ground coriander
+- 1 teaspoon ground cumin
+- 6 bone-in, skin-in chicken thighs (about 3 pounds total)
+- Torn fresh parsley, dill or arugula sprigs, for garnish
+
 ## shrimp-parm
 **Shrimp Parm**
 
