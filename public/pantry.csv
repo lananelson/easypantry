@@ -18,7 +18,7 @@ Marsala wine,wine,1,bottle,open,fridge,no,low,,,
 Chipotles in adobo,canned goods,1,can,sealed,pantry,no,low,,,7 oz can
 Refried black beans,canned goods,1,can,sealed,pantry,no,low,,,
 Canned chickpeas,canned goods,10,cans,sealed,pantry,no,low,,,
-Canned tuna,canned goods,3,cans,,pantry,no,low,Costco,keep in stock,
+Canned tuna,canned goods,1,cans,,pantry,no,low,Costco,keep in stock,
 Roasted red peppers,preserved vegetables,0.9,jar,open,fridge,yes,medium,,,"Jarred, roasted"
 Capers,preserved vegetables,7,oz,sealed,pantry,no,low,,,
 Honey,sweeteners,16,oz,open,pantry,no,low,,,Liquid honey
@@ -83,9 +83,9 @@ Avocado oil,oils & fats,67,oz,sealed,pantry,no,low,,,Costco-size bottle
 Soy sauce (less-sodium),asian sauces,2,quarts,sealed,garage,no,low,,,Single 2-quart container
 Extra virgin olive oil,oils & fats,1,bottle,sealed,pantry,no,low,Graza,keep in stock,Sizzle
 Premium oyster sauce,asian sauces,32,oz,sealed,garage,no,low,,,Large bottle
-San Marzano whole peeled tomatoes,canned goods,2,containers,sealed,garage,no,low,Costco,keep in stock,
+San Marzano whole peeled tomatoes,canned goods,1,containers,sealed,garage,no,low,Costco,keep in stock,
 Coconut milk,canned goods,7,cans,sealed,garage,no,low,,,Standard coconut milk can
-Di Bari Organic Pasta From Italy assortment,pasta,4,bags,open,garage,no,low,,,Regional pasta assortment; 4 of 6 bags remaining
+Di Bari Organic Pasta From Italy assortment,pasta,3,bags,open,garage,no,low,,,Regional pasta assortment; 3 of 6 bags remaining
 Fettuccine,pasta,500,grams,sealed,garage,no,low,,,Dry pasta
 Organic black pepper barilotti pasta,pasta,1,bag,sealed,pantry,no,low,Trader Joe's,,
 Beef tallow (sealed),oils & fats,400,grams,sealed,garage,no,low,,,Sealed jar; garage storage
@@ -184,7 +184,7 @@ Red butter lettuce,produce,2,heads,,fridge,yes,medium,Market Hall Produce,,
 Baby broccoli,produce,1.19,lb,,fridge,yes,medium,Market Hall Produce,,
 Green peas,produce,1,package,,fridge,yes,medium,Market Hall Produce,,
 Dutch yellow potatoes,produce,1.5,lb,,pantry,yes,medium,Trader Joe's,,
-Shallots,produce,4,each,,pantry,yes,medium,Trader Joe's,,
+Shallots,produce,3,each,,pantry,yes,medium,Trader Joe's,,
 Conversation olives,preserved vegetables,1,jar,sealed,pantry,no,low,Trader Joe's,,
 Whole grain Dijon mustard,condiments,1,jar,sealed,pantry,no,low,Trader Joe's,,
 Parmigiano Reggiano,cheese,1,piece,,fridge,yes,medium,Trader Joe's,,
