@@ -783,6 +783,23 @@ Auto-generated from recipe files. Do not edit manually.
 - 1 to 2 tablespoons milk, half and half, or heavy cream
 - 2 to 4 tablespoons pearl sugar
 
+## cicatelli-alla-puttanesca
+**Cicatelli alla Puttanesca**
+
+- Half a package of Di Bari cicatelli
+- 2/3 of a 28-ounce container of San Marzano whole peeled tomatoes
+- 2 cans of tuna (give half a can to the dog)
+- Peel of one whole lemon
+- Olive oil
+- Butter
+- 1 shallot
+- 6 cloves of garlic
+- Half a small jar of capers
+- Oregano
+- 1 bay leaf
+- Anchovies
+- Olives
+
 ## cilantro-lime-bean-salad-tostadas
 **Marinated Cilantro Lime Bean Salad Tostadas**
 
